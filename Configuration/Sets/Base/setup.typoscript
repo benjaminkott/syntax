@@ -31,7 +31,7 @@ page {
         syntax_prism = EXT:syntax/Resources/Public/JavaScript/prism.min.js
         syntax_plugins_linenumbers = EXT:syntax/Resources/Public/JavaScript/prism-plugin-linenumbers.min.js
         syntax_plugins_linenumbers.if.isTrue = {$plugin.tx_syntax.settings.plugins.linenumbers}
-        syntax_plugins_showlanguage = EXT:syntax/Resources/Public/JavaScript/prism-plugin-showlanguage.min.js
         syntax_plugins_toolbar = EXT:syntax/Resources/Public/JavaScript/prism-plugin-toolbar.min.js
+        syntax_plugins_showlanguage = EXT:syntax/Resources/Public/JavaScript/prism-plugin-showlanguage.min.js
     }
 }
